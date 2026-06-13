@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Muhammad Jasir – AI Engineer portfolio showcasing Machine Learning, Deep Learning, NLP, and Computer Vision projects." />
+  <title>Muhammad Jasir | AI Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated background particles -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-text">JASIR</span><span class="logo-accent"> PORTFOLIO</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" id="nav-home">Home</a></li>
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" id="nav-projects">Projects</a></li>
+        <li><a href="#experience" id="nav-experience">Experience</a></li>
+        <li><a href="#contact" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        <span class="greeting">Hello, I'm</span>
+        <span class="name-gradient">Muhammad Jasir</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-text" id="typingText"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-description">
+        AI Engineer fresher passionate about building intelligent systems with
+        <span class="highlight">Machine Learning</span>, <span class="highlight">NLP</span>,
+        and <span class="highlight">Computer Vision</span>.
+        Currently building AI-powered solutions at Pokak Technologies.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="hero-projects-btn">View My Work</a>
+        <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/jasirmuhd55" target="_blank" rel="noopener" id="hero-github" class="social-link" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" id="hero-linkedin" class="social-link" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="mailto:Jasirmuhd55@gmail.com" id="hero-email" class="social-link" title="Email">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-container">
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-ring ring-3"></div>
+        <div class="avatar-core">
+          <div class="avatar-inner">
+            <span class="avatar-letter">J</span>
+            <span class="avatar-label">AI Engineer</span>
+          </div>
+        </div>
+        <div class="orbit-dot" style="--angle:0deg; --radius:120px;"></div>
+        <div class="orbit-dot" style="--angle:120deg; --radius:120px;"></div>
+        <div class="orbit-dot" style="--angle:240deg; --radius:120px;"></div>
+      </div>
+      <div class="floating-tags">
+        <span class="tag" style="--delay:0s">Python 🐍</span>
+        <span class="tag" style="--delay:0.5s">TensorFlow 🧠</span>
+        <span class="tag" style="--delay:1s">LangChain ⛓️</span>
+        <span class="tag" style="--delay:1.5s">FastAPI ⚡</span>
+        <span class="tag" style="--delay:2s">RAG 📚</span>
+        <span class="tag" style="--delay:2.5s">OpenCV 👁️</span>
+      </div>
+    </div><!-- /.hero-visual -->
+    </div><!-- /.hero-inner -->
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            I'm an <strong>AI Engineer</strong> fresher with hands-on experience in
+            Machine Learning, Deep Learning, NLP, and Computer Vision.
+          </p>
+          <p>
+            Currently working as an <strong>AI/ML Intern at Pokak Technologies</strong>,
+            where I'm developing AI-powered solutions including Voice Assistants and
+            SmartGov AI — an intelligent citizen service platform.
+          </p>
+          <p>
+            I'm experienced in building real-world projects using Python, FastAPI,
+            LangChain, TensorFlow, OpenCV, RAG, and Agentic AI. Passionate about
+            Artificial Intelligence, intelligent automation, and innovative problem-solving.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">2</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">∞</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-details">
+          <div class="detail-card" id="about-education-card">
+            <div class="detail-icon">🎓</div>
+            <div class="detail-content">
+              <h3>Education</h3>
+              <p><strong>Diploma in AI And Robotics Engineering</strong></p>
+              <p>Bloomberg Research Institute of Digital Communication, Kerala</p>
+              <span class="detail-year">2024 – 25</span>
+            </div>
+          </div>
+          <div class="detail-card" id="about-location-card">
+            <div class="detail-icon">📍</div>
+            <div class="detail-content">
+              <h3>Location</h3>
+              <p>Kerala, India</p>
+            </div>
+          </div>
+          <div class="detail-card" id="about-interest-card">
+            <div class="detail-icon">🔬</div>
+            <div class="detail-content">
+              <h3>Areas of Interest</h3>
+              <p>Research and Development, AI Automation, Intelligent Systems</p>
+            </div>
+          </div>
+          <div class="detail-card" id="about-soft-card">
+            <div class="detail-icon">🌟</div>
+            <div class="detail-content">
+              <h3>Soft Skills</h3>
+              <p>Problem Solving · Self-learning · Presentation · Adaptability</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" id="skill-languages">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge level-expert">Python</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skill-ml">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🧠</span>
+            <h3>AI / ML Libraries</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge level-expert">TensorFlow</span>
+            <span class="skill-badge level-expert">Keras</span>
+            <span class="skill-badge level-expert">Scikit-learn</span>
+            <span class="skill-badge level-expert">NumPy</span>
+            <span class="skill-badge level-expert">Pandas</span>
+            <span class="skill-badge level-mid">OpenCV</span>
+            <span class="skill-badge level-mid">LangChain</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skill-frameworks">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚡</span>
+            <h3>Frameworks & Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge level-expert">FastAPI</span>
+            <span class="skill-badge level-expert">RAG</span>
+            <span class="skill-badge level-mid">FAISS</span>
+            <span class="skill-badge level-mid">OpenAI API</span>
+            <span class="skill-badge level-mid">JSON</span>
+            <span class="skill-badge level-mid">ROS2</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skill-devtools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Dev Tools</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge level-expert">VSCode</span>
+            <span class="skill-badge level-expert">GitHub</span>
+            <span class="skill-badge level-mid">MySQL</span>
+          </div>
+        </div>
+        <div class="skill-category" id="skill-concepts">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📚</span>
+            <h3>Core Concepts</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-badge level-expert">Machine Learning</span>
+            <span class="skill-badge level-expert">Deep Learning</span>
+            <span class="skill-badge level-expert">NLP</span>
+            <span class="skill-badge level-expert">Computer Vision</span>
+            <span class="skill-badge level-mid">Agentic AI</span>
+            <span class="skill-badge level-mid">Data Structures & Algorithms</span>
+            <span class="skill-badge level-mid">OOP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">Personal Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card" id="project-spam">
+          <div class="project-number">01</div>
+          <div class="project-header">
+            <div class="project-icon">🔍</div>
+            <h3>Spam Classification using Machine Learning</h3>
+          </div>
+          <p class="project-desc">
+            A machine learning system developed to automatically classify messages as spam.
+          </p>
+          <ul class="project-points">
+            <li>Implemented text preprocessing, tokenization, and feature extraction for improving model performance.</li>
+            <li>Trained and evaluated classification models to accurately detect spam messages.</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>NLP</span>
+          </div>
+        </div>
+
+        <div class="project-card featured" id="project-voice">
+          <div class="project-featured-badge">⭐ Featured</div>
+          <div class="project-number">02</div>
+          <div class="project-header">
+            <div class="project-icon">🎙️</div>
+            <h3>Pokak Technologies Voice Assistant – Intelligent Voice AI System</h3>
+          </div>
+          <p class="project-desc">
+            Designed a production-level voice assistant with real-time speech processing and AI responses.
+          </p>
+          <ul class="project-points">
+            <li>Used RAG architecture with PDF and web scraping for high-accuracy answers.</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>FastAPI</span><span>LangChain</span><span>JSON</span><span>FAISS</span><span>RAG</span><span>OpenAI</span>
+          </div>
+        </div>
+
+        <div class="project-card featured" id="project-smartgov">
+          <div class="project-featured-badge">⭐ Featured</div>
+          <div class="project-number">03</div>
+          <div class="project-header">
+            <div class="project-icon">🏛️</div>
+            <h3>SmartGov AI – Intelligent Citizen Service Platform</h3>
+          </div>
+          <p class="project-desc">
+            An AI-based platform that helps citizens access government services through an intelligent chatbot.
+          </p>
+          <ul class="project-points">
+            <li>Developed an AI chatbot system to handle citizen queries related to public services.</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>LLMs</span><span>FastAPI</span><span>RAG</span><span>OCR</span>
+          </div>
+        </div>
+
+        <div class="project-card" id="project-facial">
+          <div class="project-number">04</div>
+          <div class="project-header">
+            <div class="project-icon">😊</div>
+            <h3>Facial Expression Recognition System</h3>
+          </div>
+          <p class="project-desc">
+            A deep learning-based application designed to identify human emotions from facial images in real time.
+          </p>
+          <ul class="project-points">
+            <li>Implemented a Convolutional Neural Network (CNN) model to classify emotions such as happy, sad, angry, and surprised.</li>
+          </ul>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>TensorFlow/Keras</span><span>NumPy</span><span>CNN</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Where I've worked</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item" id="exp-pokak">
+          <div class="timeline-dot active"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Mar 2026 – Present</span>
+              <span class="timeline-badge current">Current</span>
+            </div>
+            <h3 class="timeline-role">AI / ML Intern</h3>
+            <p class="timeline-company">Pokak Technologies</p>
+            <ul class="timeline-points">
+              <li>Developed <strong>SmartGov AI</strong>, an intelligent chatbot platform for accessing government services.</li>
+              <li>Implemented Natural Language Processing (NLP) techniques to improve query understanding and response accuracy.</li>
+              <li>Built a <strong>Voice Assistant</strong> for the company website using speech recognition and text-to-speech.</li>
+              <li>Worked on real-world AI applications to improve user experience and automation.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="exp-technoberg">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">Aug 2025 – Nov 2025</span>
+            </div>
+            <h3 class="timeline-role">Robotics Intern</h3>
+            <p class="timeline-company">TechnoBerg</p>
+            <ul class="timeline-points">
+              <li>Hands-on experience in robotics, embedded systems, and sensor integration.</li>
+              <li>Worked with <strong>ROS2</strong> for robotic system development and control.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's connect</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">I'm open to internship opportunities, collaborations, and interesting AI projects. Feel free to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <a href="mailto:Jasirmuhd55@gmail.com" id="contact-email" class="contact-card">
+          <div class="contact-card-icon">✉️</div>
+          <h3>Email</h3>
+          <p>Jasirmuhd55@gmail.com</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="tel:+919747693716" id="contact-phone" class="contact-card">
+          <div class="contact-card-icon">📞</div>
+          <h3>Phone</h3>
+          <p>+91-9747693716</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://github.com/jasirmuhd55" target="_blank" rel="noopener" id="contact-github" class="contact-card">
+          <div class="contact-card-icon">🐙</div>
+          <h3>GitHub</h3>
+          <p>github.com/jasirmuhd55</p>
+          <span class="contact-arrow">→</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener" id="contact-linkedin" class="contact-card">
+          <div class="contact-card-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p>Connect with me</p>
+          <span class="contact-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-text">JASIR</span><span class="logo-accent"> PORTFOLIO</span>
+        </div>
+        <p class="footer-text">Designed & Built by <strong>Muhammad Jasir</strong> · AI Engineer</p>
+        <p class="footer-copy">© 2026 Muhammad Jasir. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
